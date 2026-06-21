@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>澳客 · 数据查阅与信息对照说明页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 16px;
+            background: #f9fafc;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+            color: #1e2a3e;
+            line-height: 1.7;
+            background: #f9fafc;
+            min-height: 100vh;
+        }
+
+        .page {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 4rem;
+        }
+
+        /* header / hero 区域 */
+        .hero {
+            margin-bottom: 3rem;
+            border-bottom: 1px solid #e3e9f0;
+            padding-bottom: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 550;
+            letter-spacing: -0.02em;
+            color: #0b1b2e;
+            margin-bottom: 0.6rem;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            color: #4b5a6e;
+            max-width: 540px;
+        }
+
+        .section {
+            margin-bottom: 2.8rem;
+        }
+
+        .section h2 {
+            font-size: 1.3rem;
+            font-weight: 550;
+            color: #132336;
+            margin-bottom: 0.8rem;
+            padding-bottom: 0.3rem;
+            border-bottom: 1px dashed #dce3ec;
+        }
+
+        .section p {
+            margin-bottom: 1rem;
+            color: #2c3a50;
+        }
+
+        .section ul {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 0.2rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .section li {
+            position: relative;
+            padding-left: 1.4rem;
+            margin-bottom: 0.65rem;
+            color: #2a384f;
+        }
+
+        .section li::before {
+            content: "·";
+            position: absolute;
+            left: 0.2rem;
+            color: #7595b3;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .highlight-box {
+            background: #ffffff;
+            border-left: 4px solid #cbd8e8;
+            padding: 1.2rem 1.5rem;
+            border-radius: 2px;
+            margin: 1.6rem 0;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+        }
+
+        .highlight-box p {
+            margin-bottom: 0.3rem;
+        }
+
+        .inline-link {
+            color: #1d6199;
+            text-decoration: underline;
+            text-underline-offset: 0.2rem;
+            text-decoration-color: #bccfdf;
+            transition: color 0.1s;
+        }
+
+        .inline-link:hover {
+            color: #0b3a64;
+            text-decoration-color: #0b3a64;
+        }
+
+        .faq-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .faq-item .q {
+            font-weight: 530;
+            color: #1c2f46;
+            margin-bottom: 0.25rem;
+        }
+
+        .faq-item .a {
+            color: #3d4f66;
+            padding-left: 0.2rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e4ecf7;
+            color: #1f4461;
+            font-size: 0.8rem;
+            padding: 0.2rem 0.7rem;
+            border-radius: 20px;
+            letter-spacing: 0.02em;
+            font-weight: 450;
+            margin-right: 0.3rem;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e1e8f0;
+            margin: 1.8rem 0;
+        }
+
+        .footer-note {
+            font-size: 0.9rem;
+            color: #6b7c92;
+            border-top: 1px solid #e5ecf3;
+            padding-top: 1.8rem;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 520px) {
+            .page {
+                padding: 2rem 1.2rem 3rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero p {
+                font-size: 0.95rem;
+            }
+            .section h2 {
+                font-size: 1.15rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="hero">
+            <h1>日常数据查阅 · 对照与延伸</h1>
+            <p>围绕赛事信息、即时数据与统计参考，这里整理了一份关于 <a href="https://cn-okooo.com" class="inline-link">澳客</a> 的使用思路与功能场景说明，供有需要的人快速了解。</p>
+        </div>
+
+        <!-- 摘要 -->
+        <div class="section">
+            <h2>摘要</h2>
+            <p><a href="https://cn-okooo.com" class="inline-link">澳客</a> 是一个面向体育数据查询的信息站点，主要提供赛事比分、赛程、积分榜以及各类统计对比。页面结构以数据表格和列表为主，适合需要快速查阅对照的用户。其信息更新节奏与官方赛程保持同步，可作为日常参考来源之一。</p>
+        </div>
+
+        <!-- 产品亮点 -->
+        <div class="section">
+            <h2>几个实用的亮点</h2>
+            <ul>
+                <li><strong>多维度赛程视图</strong> —— 按联赛、日期、队伍筛选，方便纵向比对不同轮次数据。</li>
+                <li><strong>积分榜与走势</strong> —— 除基础排名外，提供近几轮状态图示，辅助判断阶段表现。</li>
+                <li><strong>交锋记录整合</strong> —— 两队历史对阵汇总于同一页面，减少来回切换的麻烦。</li>
+                <li><strong>数据导出与复制</strong> —— 表格支持选中复制，便于个人整理或离线留存。</li>
+            </ul>
+        </div>
+
+        <!-- 使用建议 / 场景 -->
+        <div class="section">
+            <h2>使用建议 · 常见场景</h2>
+            <p>日常使用中，以下几个场景相对高频，且能发挥<a href="https://cn-okooo.com" class="inline-link">澳客</a>的信息组织优势：</p>
+            <ul>
+                <li><strong>赛前参考：</strong>了解主客队近期战绩、得失球分布、平均进球时间等。</li>
+                <li><strong>赛后核对：</strong>对照比赛统计（射门、角球、控球率等），补充个人观赛记录。</li>
+                <li><strong>联赛跟踪：</strong>通过积分榜及走势图观察排名变化，尤其接近赛季末段。</li>
+                <li><strong>横向比较：</strong>利用交锋记录查看不同赛季的相同对阵数据，形成长期视角。</li>
+            </ul>
+            <div class="highlight-box">
+                <p><span class="badge">提示</span> 数据站点本质是工具，建议结合官方赛程及直播信息交叉使用，避免单一来源依赖。</p>
+            </div>
+        </div>
+
+        <!-- 可信但克制的访问说明 -->
+        <div class="section">
+            <h2>关于访问与信息可靠性</h2>
+            <p><a href="https://cn-okooo.com" class="inline-link">澳客</a> 的数据来源以公开赛事统计为基础，经系统整合后展示。其特点在于更新节奏较快，且在赛程、比分等基础数据上保持较高的完整度。但任何第三方数据平台都无法保证 100% 无延迟或与官方完全一致，尤其在突发赛况调整或早期场次补报时。</p>
+            <p>因此，若用于正式分析或决策，建议以赛事官方发布为准。对于日常信息查询与拓展阅读，该站点可以提供不错的参考价值。</p>
+        </div>
+
+        <hr>
+
+        <!-- FAQ 摘要 -->
+        <div class="section">
+            <h2>常见问题摘录</h2>
+            <div class="faq-item">
+                <div class="q">Q：是否需要注册才能查看数据？</div>
+                <div class="a">大部分赛程、比分、积分榜内容可直接浏览，部分详细统计或定制功能可能需要登录账户，以页面实际提示为准。</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">Q：数据更新频率大概是多久？</div>
+                <div class="a">比分在比赛进行中一般会实时或准实时更新；赛程、积分榜等每日至少同步一次。具体视赛事类型与数据通道情况略有差异。</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">Q：能否在移动端流畅使用？</div>
+                <div class="a">页面采用响应式设计，手机浏览器可直接操作表格筛选与滚动，体验尚可。个别深度统计页面加载数据较多时可稍作等待。</div>
+            </div>
+        </div>
+
+        <!-- 结尾 延伸阅读 -->
+        <div class="footer-note">
+            <p>以上内容为功能介绍与使用思路整理。如需直接查看赛事数据，可访问 <a href="https://cn-okooo.com" class="inline-link">澳客</a> 首页，或通过站内搜索定向查找特定联赛与队伍。保持理性查阅，信息服务于判断。</p>
+        </div>
+    </div>
+</body>
+</html>
